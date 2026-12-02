@@ -9,4 +9,8 @@ To preview the website, open index.html in a browser. The contact form is for de
 
 ## Project links
 
-Add my GitHub repository and GitHub Pages links after publishing.
+Website Link:
+https://fakeha-18.github.io/IS117_P4/
+
+GitHub Repository Link:
+https://github.com/fakeha-18/IS117_P4
